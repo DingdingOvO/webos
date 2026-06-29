@@ -10,7 +10,7 @@
     "clean": "rm -rf dist"
   },
   "devDependencies": {
-    "@webgpu/types": "^0.1.70",
+    "@webgpu/types": "^0.1.71",
     "html-webpack-plugin": "^5.6.0",
     "ts-loader": "^9.5.0",
     "typescript": "^5.3.0",
